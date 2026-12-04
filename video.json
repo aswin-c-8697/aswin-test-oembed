@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "type": "video",
+  "provider_name": "OEmbed Test",
+  "provider_url": "https://<you>.github.io/",
+  "title": "Custom video unfurl test",
+  "description": "Testing type=video",
+  "author_name": "Tester",
+  "thumbnail_url": "https://<you>.github.io/oembed-test/thumb.jpg",
+  "width": 640,
+  "height": 360,
+  "html": "<iframe src=\"https://www.youtube.com/embed/dQw4w9WgXcQ\" frameborder=\"0\" allow=\"autoplay; encrypted-media\"></iframe>"
+}
